@@ -1,0 +1,33 @@
+SPL BLINK - bo cai rieng
+========================
+
+Bo nay chi them nhap nhay bien toc do. Khong cai lai Android Auto,
+CarPlay hay VietMap BLE.
+
+Dieu kien
+- Xe da cai bo D:\car\VIETNAV, va vietmap-h50 dang ghi gioi han vao vm_spl.txt.
+- USB FAT32. Chep TOAN BO thu muc nay ra goc USB, ke ca jci-autoupdate
+  va file .up.
+
+Tren xe
+1. Bat may, cam USB, chon cai dat.
+2. Bam Install.
+3. Khi gioi han toc do doi, bien tren HUD nhap nhay 7 lan. Moi lan tat 0.5 giay roi hien 0.5 giay.
+4. Log nhap nhay: /tmp/vietmap-spl-blink.log
+
+Thu log VietMap H50
+1. Sau khi Install, khoi dong lai xe mot lan de bat trace.
+2. Chay xe, mo VietMap, de H50 nhan dan duong, bien bao, gioi han toc do.
+3. Cam USB, chon Thu log. Man hinh hien so khung, lo trinh, gioi han toc do.
+4. Bam Ghi USB neu muon luu. Bam Khong thi khong ghi gi len USB.
+5. Mang ve thu muc h50-debug-<ngay-gio> tren USB.
+   h50-route-trace.log: lenh, header_hex, payload_hex.
+   h50-cmu.log: H50_ROUTE, SPEED_LIMIT.
+Thu nhieu lan duoc. Moi lan mot thu muc rieng.
+
+Go bo
+- Cam lai USB nay, bam Uninstall.
+- Go bo nay TRUOC khi go bo kit VIETNAV, vi bo nay co sua
+  /jci/scripts/vietmap-ble-start.sh va co giu ban sao luu.
+
+Neu cai lai kit VIETNAV sau nay, chay lai Install cua bo nay.

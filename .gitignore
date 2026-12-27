@@ -1,0 +1,6 @@
+System Volume Information/
+__MACOSX/
+h50-debug-*/
+*.log
+.DS_Store
+Thumbs.db
